@@ -1,0 +1,15 @@
+name: user_demo
+description: Demo Flutter giao tiếp với backend User API
+publish_to: 'none'
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  image_picker: ^0.8.7+5
+flutter:
+  uses-material-design: true
+  
